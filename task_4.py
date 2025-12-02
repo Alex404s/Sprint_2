@@ -22,7 +22,7 @@ class EmployeeSalary:
     
     @classmethod
     def set_hourly_payment(cls, new_hourly_payment):
-        EmployeeSalary.hourly_payment = new_hourly_payment
+        cls.hourly_payment = new_hourly_payment
         
         
     def salary(self):
@@ -33,7 +33,7 @@ worker_1 = EmployeeSalary.get_hours('Alex', '', 3, 'asdasd')
 print(worker_1.hours)
 worker_2 = EmployeeSalary.get_email('Петр', '', 3, '') 
 print(worker_2.email)
-EmployeeSalary.set_hourly_payment(200)
+#EmployeeSalary.set_hourly_payment(200)
 print(EmployeeSalary.hourly_payment)
 worker_3 = EmployeeSalary('Анна', 6, 3, 'asdasd')
 print(worker_3.salary())
