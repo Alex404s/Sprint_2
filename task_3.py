@@ -25,7 +25,7 @@ class PointsForMeters:
 class TotalPoints(PointsForPlace, PointsForMeters):
 
     def get_total_points(self, meters, place):
-        total = PointsForMeters.get_points_for_meters(meters) + PointsForPlace.get_points_for_place(place)
+        total = super().get_points_for_meters(meters) + super().get_points_for_place(place)
         return total
 
 points_for_place = PointsForPlace()
