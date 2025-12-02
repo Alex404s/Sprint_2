@@ -26,14 +26,14 @@ class EmployeeSalary:
         
         
     def salary(self):
-        return (self.hours * EmployeeSalary.hourly_payment)
+        return (self.hours * self.hourly_payment)
 
     
 worker_1 = EmployeeSalary.get_hours('Alex', '', 3, 'asdasd')    
 print(worker_1.hours)
 worker_2 = EmployeeSalary.get_email('Петр', '', 3, '') 
 print(worker_2.email)
-#EmployeeSalary.set_hourly_payment(200)
+EmployeeSalary.set_hourly_payment(200)
 print(EmployeeSalary.hourly_payment)
 worker_3 = EmployeeSalary('Анна', 6, 3, 'asdasd')
 print(worker_3.salary())
